@@ -25,10 +25,10 @@
           <a href="#contact">Contact</a>
         </nav>
 
-        <a class="nav-cta" href="#contact">Let's Talk</a>
+        <a class="nav-cta" href="https://wa.link/7aeb2b" target="_blank" rel="noreferrer">Let's Talk</a>
 
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-          ☰
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
       </div>
     </header>
@@ -37,48 +37,43 @@
       <section class="hero section">
         <div class="container hero-grid">
           <div class="hero-visual reveal">
-            <img class="portrait-placeholder" src="/src/assets/Confident%20Portrait%20in%20Black.png" alt="Ahmed Olugbasa, Full-Stack Software Engineer" />
+            <div class="portrait-frame">
+              <img class="hero-portrait" src="/src/assets/Confident%20Portrait%20in%20Black.png" alt="Portrait of Ahmed Olugbasa in a black shirt" />
+              <div class="portrait-caption">
+                <span>AHMED OLUGBASA</span>
+                <span>LAGOS, NIGERIA</span>
+              </div>
+            </div>
           </div>
 
           <div class="hero-copy">
-            <p class="eyebrow">Full-Stack Software Engineer • Lagos, Nigeria</p>
-            <h1>I build software from the interface to the infrastructure.</h1>
+            <p class="eyebrow"><span class="eyebrow-mark"></span> Full-Stack Software Engineer</p>
+            <h1>I build software<br />from the interface<br />to the <br class="hero-mobile-break" /><em>infrastructure.</em></h1>
             <p class="lede">
-              I'm Ahmed Olugbasa, a full-stack software engineer building responsive digital
-              experiences, reliable backend systems, and practical technology solutions.
+              I bring thoughtful interfaces and dependable backend systems together to build useful digital products.
             </p>
 
-            <div class="descriptor-row" aria-label="Professional specialties">
-              <span>Frontend Engineering</span>
-              <span>Backend Engineering</span>
-              <span>AI-Powered Applications</span>
-            </div>
-
-            <div class="mini-metrics" aria-label="Portfolio overview">
-              <div>
-                <strong>03</strong>
-                <span>featured builds</span>
-              </div>
-              <div>
-                <strong>Full</strong>
-                <span>stack engineer</span>
-              </div>
-              <div>
-                <strong>AI</strong>
-                <span>product thinking</span>
-              </div>
-            </div>
-
             <div class="cta-row">
-              <a class="primary-btn" href="#projects">Explore My Work →</a>
-              <a class="secondary-btn" href="#contact">Let's Connect</a>
+              <a class="primary-btn" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+              <a class="secondary-btn" href="https://wa.link/7aeb2b" target="_blank" rel="noreferrer">Let's talk <span aria-hidden="true">↗</span></a>
             </div>
 
             <div class="social-row" aria-label="Social links">
-              <a href="https://github.com/Ahmedscreativeverse" target="_blank" rel="noreferrer">↗ GitHub</a>
-              <a href="https://linkedin.com/in/olugbasa-ahmed" target="_blank" rel="noreferrer">↗ LinkedIn</a>
+              <a href="https://github.com/larmedor" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://linkedin.com/in/olugbasa-ahmed" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
             </div>
+          </div>
+        </div>
+      </section>
 
+      <section class="tech-ribbon" aria-label="Core technologies">
+        <p class="visually-hidden">Core technologies: JavaScript, TypeScript, React, Python, FastAPI, Java, Spring Boot, PostgreSQL, Supabase, Google Gemini API.</p>
+        <div class="ribbon-track" aria-hidden="true">
+          <div class="ribbon-group">
+            <span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>React</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>Java</span><i></i><span>Spring Boot</span><i></i><span>PostgreSQL</span><i></i><span>Supabase</span><i></i><span>Google Gemini API</span><i></i>
+          </div>
+          <div class="ribbon-group">
+            <span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>React</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>Java</span><i></i><span>Spring Boot</span><i></i><span>PostgreSQL</span><i></i><span>Supabase</span><i></i><span>Google Gemini API</span><i></i>
           </div>
         </div>
       </section>
@@ -108,9 +103,9 @@
           </div>
 
           <div class="about-meta reveal">
-            <div>⌨️ Semicolon Africa training</div>
-            <div>🗄️ Frontend & backend experience</div>
-            <div>🧠 AI-powered product thinking</div>
+            <div>Semicolon Africa training</div>
+            <div>Frontend & backend experience</div>
+            <div>AI-powered product thinking</div>
           </div>
         </div>
       </section>
@@ -201,11 +196,11 @@
         <div class="container">
           <div class="section-heading reveal">
             <p class="kicker">Selected projects</p>
-            <h2>Focused product work with technical depth.</h2>
+            <h2>A few things I've <em>built.</em></h2>
           </div>
 
           <div class="projects-list">
-            <article class="project-item reveal">
+            <article class="project-item project-item--aroko reveal">
               <div class="project-index">01</div>
               <div class="project-visual" aria-hidden="true">
                 <div class="device-shell">
@@ -235,10 +230,13 @@
                 <div class="stack-row">
                   <span>Next.js</span><span>React</span><span>TypeScript</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Supabase</span><span>Gemini API</span>
                 </div>
+                <div class="project-links">
+                  <a href="https://aroko-ai.vercel.app/" target="_blank" rel="noreferrer">Live website ↗</a>
+                </div>
               </div>
             </article>
 
-            <article class="project-item reveal">
+            <article class="project-item project-item--kolo reveal">
               <div class="project-index">02</div>
               <div class="project-visual" aria-hidden="true">
                 <div class="device-shell">
@@ -274,8 +272,40 @@
               </div>
             </article>
 
-            <article class="project-item reveal">
+            <article class="project-item project-item--dream-chasers reveal">
               <div class="project-index">03</div>
+              <div class="project-visual" aria-hidden="true">
+                <div class="device-shell">
+                  <div class="device-header"><span></span><span></span><span></span></div>
+                  <div class="mockup-content">
+                    <div class="mockup-sidebar"></div>
+                    <div class="mockup-body">
+                      <div class="mockup-line long"></div>
+                      <div class="mockup-line"></div>
+                      <div class="mockup-cards"><div></div><div></div><div></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-copy">
+                <p class="project-category">Personal Development / Entrepreneurship</p>
+                <h3>Dream Chasers Academy</h3>
+                <p>Frontend website for a personal development and entrepreneurship academy helping young people discover their gifts and fulfil their purpose.</p>
+                <div class="project-detail-block">
+                  <h4>My contribution</h4>
+                  <p>Built the frontend website with React, Tailwind CSS, and Framer Motion.</p>
+                </div>
+                <div class="stack-row">
+                  <span>React</span><span>Tailwind CSS</span><span>Framer Motion</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://dream-chaser-academy-project.vercel.app/" target="_blank" rel="noreferrer">Live website ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-item project-item--larmedor reveal">
+              <div class="project-index">04</div>
               <div class="project-visual" aria-hidden="true">
                 <div class="device-shell">
                   <div class="device-header"><span></span><span></span><span></span></div>
@@ -363,15 +393,14 @@
           </div>
 
           <div class="contact-links">
-            <a href="mailto:olugbasaahmed@gmail.com">✉ olugbasaahmed@gmail.com</a>
+            <a href="mailto:olugbasaahmed@gmail.com">olugbasaahmed@gmail.com</a>
             <a href="https://linkedin.com/in/olugbasa-ahmed" target="_blank" rel="noreferrer">↗ LinkedIn</a>
-            <a href="https://github.com/Ahmedscreativeverse" target="_blank" rel="noreferrer">↗ GitHub</a>
-            <div class="location-line">📍 Lagos, Nigeria.</div>
+            <a href="https://github.com/larmedor" target="_blank" rel="noreferrer">↗ GitHub</a>
+            <div class="location-line">Lagos, Nigeria</div>
           </div>
 
           <div class="contact-actions">
-            <button type="button" data-copy-email>Copy email</button>
-            <a href="mailto:olugbasaahmed@gmail.com">Start a conversation</a>
+            <a href="https://wa.link/7aeb2b" target="_blank" rel="noreferrer">Start a conversation</a>
           </div>
         </div>
       </div>
